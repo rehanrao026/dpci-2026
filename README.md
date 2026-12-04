@@ -30,4 +30,4 @@ BEA Regional Price Parities (SARPP, 2024), BEA personal consumption expenditures
 Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
 ## How to cite
-Ayub, R. (2026). *U.S. Dental Price Cost Index (DPCI) by State (Dataset, Model DPCI-2026.4)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX  <!-- replace after publishing -->
+Ayub, R. (2026). *U.S. Dental Price Cost Index (DPCI) by State (Dataset, Model DPCI-2026.4)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24845403  <!-- replace after publishing -->
