@@ -10,6 +10,7 @@ authors:
     given-names: R.
 url: "https://dentalcostscalculator.com/data"
 # doi: 10.5281/zenodo.24845403   # add after Zenodo publishes
+orcid: "https://orcid.org/0009-0008-8428-2434"
 keywords:
   - dental costs
   - regional price parities
