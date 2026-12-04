@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "U.S. Dental Price Cost Index (DPCI) by State (Dataset, Model DPCI-2026.4)"
+type: dataset
+version: "2026.4"
+date-released: 2026-09-28
+license: CC-BY-4.0
+authors:
+  - family-names: Ayub
+    given-names: R.
+url: "https://dentalcostscalculator.com/data"
+# doi: 10.5281/zenodo.XXXXXXX   # add after Zenodo publishes
+keywords:
+  - dental costs
+  - regional price parities
+  - health economics

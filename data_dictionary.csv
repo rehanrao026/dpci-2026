@@ -1,0 +1,22 @@
+column,type,unit,description,source
+jurisdiction,text,,State name or District of Columbia (51 jurisdictions),—
+postal_code,text,,Two-letter USPS code,—
+rpp_all_items,number,"index, US=100","BEA Regional Price Parity, all items (SARPP Line 1)",BEA SARPP
+rpp_housing_rents,number,"index, US=100","BEA Regional Price Parity, housing/rents (SARPP Line 3)",BEA SARPP
+rpp_vintage_year,integer,year,Reference year of both RPP columns,BEA SARPP
+da_wage_usd,integer,USD per year,Dental assistants (SOC 31-9091) annual wage,BLS OEWS
+da_wage_vintage,text,,"OEWS release used for da_wage_usd (May 2025, or May 2024 carry-forward for Kansas)",BLS OEWS
+hyg_wage_usd,integer,USD per year,Dental hygienists (SOC 29-1292) annual wage,BLS OEWS
+hyg_wage_vintage,text,,OEWS release used for hyg_wage_usd,BLS OEWS
+us_da_wage_usd,integer,USD per year,National dental assistant wage used as denominator,BLS OEWS
+us_hyg_wage_usd,integer,USD per year,National dental hygienist wage used as denominator,BLS OEWS
+ddui_per_capita_usd,number,USD per capita,Health care personal consumption expenditures per capita (Dental Demand & Utilization Index input),BEA SAPCE2 Line 16
+ddui_us_average_usd,number,USD per capita,US per-capita figure used as denominator,BEA SAPCE2
+ddui_reference_year,integer,year,Reference year of DDUI columns,BEA SAPCE2
+ddui_source_name,text,,Name of the BEA series used for DDUI,—
+dpci_formula_version,text,,Model version that produced the values (DPCI-2026.4),—
+dpci_raw,number,ratio,"0.25*RPP_all/100 + 0.25*RPP_housing/100 + 0.30*mean(DA/US_DA, HYG/US_HYG) + 0.20*DDUI/DDUI_US; six decimals",computed
+dpci_final,number,"multiplier, mean=1",dpci_raw divided by the 51-jurisdiction mean of dpci_raw (0.97117536); four decimals,computed
+rank_2026_4,integer,1-51,"Rank by dpci_final, 1 = highest; no ties",computed
+source_urls,text,,"Semicolon-separated source file URLs (BLS OEWS state file, BEA SARPP, BEA SAPCE)",—
+notes,text,,Row-level data note (only Kansas carries a vintage exception),—
